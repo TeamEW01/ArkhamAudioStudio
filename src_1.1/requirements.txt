@@ -1,0 +1,4 @@
+miniaudio>=1.60      # audio decoding/resampling when FFmpeg is not installed
+cffi>=1.15
+pillow>=10.0         # artwork (backgrounds, icon); the program still runs without it
+pyinstaller>=6.0     # only needed to build the .exe
